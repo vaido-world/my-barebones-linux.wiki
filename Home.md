@@ -7,6 +7,7 @@ Makefile:932: *** "Cannot generate ORC metadata for CONFIG_UNWINDER_ORC=y, pleas
 
 ```
 sudo apt-get update
-sudo apt-get install linux-generic
+sudo apt install libelf-dev
+# sudo apt-get install linux-generic
 ```
 https://askubuntu.com/questions/1070066/how-to-install-libelf-devel-or-elfutils-libelf-devel-in-ubuntu-18-04-hp-laptop-a
