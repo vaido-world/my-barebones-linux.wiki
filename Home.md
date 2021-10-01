@@ -1,4 +1,4 @@
-Welcome to the my-barebones-linux wiki!
+Welcome to the my-barebones-linux wiki! Ubuntu 19.04 with 5.0.0 kernel Edition
 
 ```
 Makefile:932: *** "Cannot generate ORC metadata for CONFIG_UNWINDER_ORC=y, please install libelf-dev, libelf-devel or elfutils-libelf-devel".  Stop.
