@@ -170,3 +170,14 @@ make[1]: Leaving directory '/home/naudotojas/Documents/2021/my-barebones-linux-m
 ```
 sudo apt-get install bison
 ```
+### libssl-dev  is missing on the system
+
+```
+scripts/extract-cert.c:21:10: fatal error: openssl/bio.h: No such file or directory
+ #include <openssl/bio.h>
+
+```
+```
+sudo apt-get install libssl-dev 
+
+```
