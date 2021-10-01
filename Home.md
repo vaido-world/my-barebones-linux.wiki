@@ -27,3 +27,7 @@ make[1]: *** [Makefile:538: defconfig] Error 2
 make[1]: Leaving directory '/home/naudotojas/Documents/2021/my-barebones-linux-master/linux-5.0.1'
 
 ```
+```
+sudo apt-get install flex
+
+```
