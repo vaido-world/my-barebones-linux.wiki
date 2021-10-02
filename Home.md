@@ -232,3 +232,8 @@ gcc -static helloworld.c -o init
 ```
 find . | cpio -o -H newc | gzip > ../initramfs
 ```
+
+```
+qemu-system-x86_64 -m 2048 -kernel vmlinuz -initrd initramfs
+
+```
