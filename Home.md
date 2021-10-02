@@ -206,3 +206,5 @@ initramfs: initfs initfs/init
 ```
 
 ```
+
+https://landley.net/writing/rootfs-howto.html
