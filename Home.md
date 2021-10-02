@@ -181,3 +181,10 @@ scripts/extract-cert.c:21:10: fatal error: openssl/bio.h: No such file or direct
 sudo apt-get install libssl-dev 
 
 ```
+
+### Missing
+```
+grub-mkrescue: warning: Your xorriso doesn't support `--grub2-boot-info'. Some features are disabled. Please use xorriso 1.2.9 or later..
+sudo apt-get install xorriso
+
+```
