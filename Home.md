@@ -193,3 +193,16 @@ sudo apt-get install xorriso
 ```
 sudo apt install qemu-system-x86
 ```
+
+### Initramfs is currently not generated properly (Init not found)
+```
+ qemu-system-x86_64 -m 2048 -kernel vmlinuz -initrd initramfs
+
+```
+# Initramfs build targets
+initramfs: initfs initfs/init
+	cd initfs/ && find . | cpio -o --format=newc > ../initramfs
+
+```
+
+```
