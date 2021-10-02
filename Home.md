@@ -215,8 +215,10 @@ https://landley.net/writing/rootfs-howto.html
 
 int main(int argc, char *argv[])
 {
-  printf("Hello world\n");
-  sleep(999999999);
+  while (1){
+    printf("Hello world\n");
+    sleep(1);
+  }
 }
 ```
 
