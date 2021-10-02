@@ -1,0 +1,2 @@
+It is recommened to clean the `.Trash-1000` folder on the USB drive, if you encounter any errors.  
+This folder is equal to undeleted caches of USB drive. Ventoy can keep on referencing them in the Boot Menu.
