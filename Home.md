@@ -230,7 +230,8 @@ gcc -static helloworld.c -o init
 
 
 ```
-find . | cpio -o -H newc > ../initramfs
+cd initfs/ && find . | cpio --create --format="newc" > ../initramfs
+
 ```
 
 ```
