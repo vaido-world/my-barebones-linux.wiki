@@ -182,7 +182,7 @@ sudo apt-get install libssl-dev
 
 ```
 
-### Missing xorriso
+### xorriso is missing on the system
 ```
 grub-mkrescue: warning: Your xorriso doesn't support `--grub2-boot-info'. Some features are disabled. Please use xorriso 1.2.9 or later..
 sudo apt-get install xorriso
