@@ -208,3 +208,23 @@ initramfs: initfs initfs/init
 ```
 
 https://landley.net/writing/rootfs-howto.html
+
+
+```
+#include <stdio.h>
+
+int main(int argc, char *argv[])
+{
+  printf("Hello world\n");
+  sleep(999999999);
+}
+```
+
+```
+gcc -static hello.c -o init
+```
+
+
+```
+find . | cpio -o -H newc | gzip > ../initramfs
+```
