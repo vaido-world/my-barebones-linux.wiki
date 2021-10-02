@@ -211,6 +211,7 @@ https://landley.net/writing/rootfs-howto.html
 
 
 ```
+cat <<EOF > helloworld.c
 #include <stdio.h>
 
 int main(int argc, char *argv[])
@@ -220,10 +221,11 @@ int main(int argc, char *argv[])
     sleep(1);
   }
 }
+EOF
 ```
 
 ```
-gcc -static hello.c -o init
+gcc -static helloworld.c -o init
 ```
 
 
