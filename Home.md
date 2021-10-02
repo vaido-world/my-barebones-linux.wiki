@@ -188,3 +188,8 @@ grub-mkrescue: warning: Your xorriso doesn't support `--grub2-boot-info'. Some f
 sudo apt-get install xorriso
 
 ```
+
+### Remember to install QEMU x86 Emulator
+```
+sudo apt install qemu-system-x86
+```
