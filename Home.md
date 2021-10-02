@@ -238,3 +238,11 @@ cd initfs/ && find . | cpio --create --format="newc" > ../initramfs
 qemu-system-x86_64 -m 2048 -kernel vmlinuz -initrd initramfs
 
 ```
+
+
+### 
+```
+grub-mkrescue: error: `mformat` invocation failed
+
+```
+sudo apt install mtools
